@@ -56,8 +56,7 @@ core:
     background: rose
 
   missing_symlink_target:
-    foreground: surface
-    background: rose
+    foreground: rose
 
   setuid: {}
 
